@@ -1,0 +1,232 @@
+Variable,Station,Group,count,mean,std,min,25%,50%,75%,max
+PM2.5,Collectorate Gaya,Overall,23268.0,66.184,49.992,1.0,33.5,54.0,84.25,977.0
+PM10,Collectorate Gaya,Overall,0.0,,,,,,,
+NO2,Collectorate Gaya,Overall,23184.0,7.493,4.523,0.0,3.73,7.38,10.03,48.9
+SO2,Collectorate Gaya,Overall,22479.0,11.99,4.466,0.1,8.6,11.95,14.73,58.38
+CO,Collectorate Gaya,Overall,22592.0,1.161,1.005,0.0,0.65,0.94,1.26,9.76
+O3,Collectorate Gaya,Overall,23851.0,38.286,23.694,2.0,19.75,20.68,63.13,296.2
+RH,Collectorate Gaya,Overall,23965.0,66.485,17.556,1.0,55.25,68.25,80.0,99.0
+WD,Collectorate Gaya,Overall,23944.0,139.305,98.014,1.0,39.0,158.0,213.25,358.5
+AT,Collectorate Gaya,Overall,23966.0,24.573,6.788,1.1,18.88,24.33,29.7,43.68
+RF,Collectorate Gaya,Overall,23961.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WS,Collectorate Gaya,Overall,23316.0,1.026,1.583,0.0,0.3,0.9,1.05,22.9
+PM2.5,Collectorate Gaya,Winter,5928.0,104.584,61.417,4.0,61.75,89.5,133.25,611.75
+PM10,Collectorate Gaya,Winter,0.0,,,,,,,
+NO2,Collectorate Gaya,Winter,5683.0,9.665,5.417,0.0,3.95,9.9,14.515,30.1
+SO2,Collectorate Gaya,Winter,5696.0,13.681,4.82,0.18,10.73,14.27,15.75,46.18
+CO,Collectorate Gaya,Winter,5591.0,1.09,0.9,0.0,0.65,0.87,1.15,9.28
+O3,Collectorate Gaya,Winter,6032.0,33.573,23.504,2.0,19.23,20.07,60.1,89.75
+RH,Collectorate Gaya,Winter,6035.0,67.32,16.575,25.0,53.25,67.5,82.25,94.0
+WD,Collectorate Gaya,Winter,6032.0,150.494,100.841,1.0,38.188,161.5,222.0,323.0
+AT,Collectorate Gaya,Winter,6035.0,19.395,4.612,9.25,16.13,19.23,22.565,31.75
+RF,Collectorate Gaya,Winter,6035.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WS,Collectorate Gaya,Winter,5682.0,0.9,1.125,0.0,0.3,0.9,1.05,22.9
+PM2.5,Collectorate Gaya,Summer,7916.0,52.879,29.458,1.0,32.75,48.0,67.0,458.5
+PM10,Collectorate Gaya,Summer,0.0,,,,,,,
+NO2,Collectorate Gaya,Summer,7909.0,6.233,4.032,0.1,2.6,5.17,9.88,48.9
+SO2,Collectorate Gaya,Summer,7792.0,10.673,4.486,0.1,7.9,11.08,12.33,52.9
+CO,Collectorate Gaya,Summer,7404.0,1.325,1.289,0.0,0.57,0.93,1.5,9.56
+O3,Collectorate Gaya,Summer,8061.0,42.302,24.287,2.33,19.98,46.1,64.5,187.0
+RH,Collectorate Gaya,Summer,8118.0,57.074,19.168,1.0,41.25,59.0,72.25,99.0
+WD,Collectorate Gaya,Summer,8100.0,132.059,97.933,1.0,22.25,150.125,210.0,358.5
+AT,Collectorate Gaya,Summer,8119.0,26.785,7.426,1.1,20.03,27.23,32.865,43.68
+RF,Collectorate Gaya,Summer,8118.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WS,Collectorate Gaya,Summer,8120.0,1.02,1.2,0.0,0.33,0.9,1.08,16.5
+PM2.5,Collectorate Gaya,Monsoon,5596.0,34.118,29.116,1.0,20.25,31.0,43.0,977.0
+PM10,Collectorate Gaya,Monsoon,0.0,,,,,,,
+NO2,Collectorate Gaya,Monsoon,5648.0,7.103,4.432,0.0,3.75,8.19,9.58,36.45
+SO2,Collectorate Gaya,Monsoon,5062.0,11.698,3.983,0.2,8.38,11.95,14.83,58.38
+CO,Collectorate Gaya,Monsoon,5664.0,1.142,0.91,0.0,0.8,1.06,1.27,9.76
+O3,Collectorate Gaya,Monsoon,5821.0,39.378,23.082,9.4,20.08,21.0,63.58,177.5
+RH,Collectorate Gaya,Monsoon,5871.0,75.907,11.85,33.25,67.5,76.25,85.0,95.0
+WD,Collectorate Gaya,Monsoon,5871.0,136.374,91.294,1.0,55.25,159.0,201.0,339.75
+AT,Collectorate Gaya,Monsoon,5871.0,27.182,5.306,17.28,21.58,28.45,30.8,37.23
+RF,Collectorate Gaya,Monsoon,5867.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WS,Collectorate Gaya,Monsoon,5795.0,1.155,2.296,0.0,0.3,0.58,0.98,15.98
+PM2.5,Collectorate Gaya,Post-Monsoon,3828.0,81.109,44.062,1.0,52.75,74.5,101.5,613.5
+PM10,Collectorate Gaya,Post-Monsoon,0.0,,,,,,,
+NO2,Collectorate Gaya,Post-Monsoon,3944.0,7.448,2.655,0.2,4.022,7.38,9.2,19.15
+SO2,Collectorate Gaya,Post-Monsoon,3929.0,12.524,3.478,0.1,9.23,14.13,14.78,26.2
+CO,Collectorate Gaya,Post-Monsoon,3933.0,0.977,0.482,0.0,0.71,0.93,1.12,4.64
+O3,Collectorate Gaya,Post-Monsoon,3937.0,35.673,22.001,17.0,19.7,20.18,59.65,296.2
+RH,Collectorate Gaya,Post-Monsoon,3941.0,70.557,12.463,41.0,60.75,70.5,80.5,95.0
+WD,Collectorate Gaya,Post-Monsoon,3941.0,141.439,101.805,1.0,38.5,165.0,220.0,309.25
+AT,Collectorate Gaya,Post-Monsoon,3941.0,24.056,5.523,11.63,19.35,25.18,28.25,35.17
+RF,Collectorate Gaya,Post-Monsoon,3941.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WS,Collectorate Gaya,Post-Monsoon,3719.0,1.03,1.542,0.0,0.3,0.9,1.1,14.48
+PM2.5,Collectorate Gaya,Train,16419.0,69.645,52.483,1.0,34.25,55.5,89.0,613.5
+PM10,Collectorate Gaya,Train,0.0,,,,,,,
+NO2,Collectorate Gaya,Train,16795.0,8.446,4.643,0.1,3.83,9.25,11.28,33.43
+SO2,Collectorate Gaya,Train,16581.0,12.344,4.762,0.1,8.83,13.3,15.0,58.38
+CO,Collectorate Gaya,Train,16113.0,1.226,1.021,0.0,0.7,1.0,1.33,9.76
+O3,Collectorate Gaya,Train,16737.0,45.945,24.367,2.0,19.93,57.03,65.53,187.0
+RH,Collectorate Gaya,Train,16816.0,65.575,19.214,1.0,52.25,67.75,81.5,95.0
+WD,Collectorate Gaya,Train,16794.0,172.419,85.518,1.0,121.562,179.75,229.25,358.5
+AT,Collectorate Gaya,Train,16816.0,26.875,6.528,1.1,21.95,28.0,31.28,43.68
+RF,Collectorate Gaya,Train,16811.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WS,Collectorate Gaya,Train,16375.0,1.021,1.881,0.0,0.3,0.4,0.98,22.9
+PM2.5,Collectorate Gaya,Test,6849.0,57.887,42.308,1.0,31.5,51.0,74.5,977.0
+PM10,Collectorate Gaya,Test,0.0,,,,,,,
+NO2,Collectorate Gaya,Test,6389.0,4.988,2.984,0.0,2.5,5.57,7.33,48.9
+SO2,Collectorate Gaya,Test,5898.0,10.995,3.303,0.18,8.5,11.115,12.03,25.58
+CO,Collectorate Gaya,Test,6479.0,0.999,0.944,0.0,0.545,0.84,1.08,9.44
+O3,Collectorate Gaya,Test,7114.0,20.269,4.772,9.4,19.65,20.03,20.4,296.2
+RH,Collectorate Gaya,Test,7149.0,68.627,12.581,33.25,62.0,68.75,77.25,99.0
+WD,Collectorate Gaya,Test,7150.0,61.528,79.807,1.0,1.0,16.0,112.5,323.0
+AT,Collectorate Gaya,Test,7150.0,19.157,3.521,9.63,17.43,18.9,21.15,31.75
+RF,Collectorate Gaya,Test,7150.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WS,Collectorate Gaya,Test,6941.0,1.036,0.278,0.0,0.9,0.9,1.1,3.15
+PM2.5,Kareemganj,Overall,23066.0,52.655,57.8,1.0,19.25,36.25,64.5,947.0
+PM10,Kareemganj,Overall,23252.0,140.126,108.873,1.0,62.25,113.75,189.562,967.0
+NO2,Kareemganj,Overall,25427.0,17.432,19.525,0.1,4.2,13.35,24.38,187.13
+SO2,Kareemganj,Overall,24793.0,12.352,15.542,0.1,6.65,9.03,12.85,199.7
+CO,Kareemganj,Overall,24678.0,0.842,0.749,0.0,0.46,0.67,0.88,8.46
+O3,Kareemganj,Overall,24132.0,32.3,32.244,0.1,12.378,22.13,39.18,476.4
+RH,Kareemganj,Overall,25374.0,72.278,20.397,13.75,58.25,77.5,89.5,98.0
+WD,Kareemganj,Overall,25134.0,160.132,98.729,1.0,52.5,180.0,244.0,359.0
+AT,Kareemganj,Overall,25515.0,26.23,7.232,7.3,21.4,27.28,30.98,47.5
+RF,Kareemganj,Overall,25509.0,0.037,0.487,0.0,0.0,0.0,0.0,25.63
+WS,Kareemganj,Overall,25134.0,1.938,0.982,0.0,1.1,1.75,2.53,6.68
+PM2.5,Kareemganj,Winter,5879.0,84.555,73.292,2.0,38.75,59.75,103.0,592.0
+PM10,Kareemganj,Winter,5993.0,215.921,123.462,14.25,128.5,190.75,272.25,872.25
+NO2,Kareemganj,Winter,6258.0,22.832,26.967,0.1,4.33,14.0,24.43,187.13
+SO2,Kareemganj,Winter,5888.0,15.3,23.332,0.1,7.13,8.83,11.8,199.7
+CO,Kareemganj,Winter,6049.0,0.964,0.869,0.0,0.54,0.73,1.04,7.84
+O3,Kareemganj,Winter,6141.0,31.647,33.617,0.1,11.0,20.65,36.03,216.5
+RH,Kareemganj,Winter,6236.0,76.633,16.659,25.0,64.75,81.5,90.25,98.0
+WD,Kareemganj,Winter,6264.0,180.196,94.973,4.67,97.438,217.0,253.5,353.5
+AT,Kareemganj,Winter,6271.0,17.639,5.107,7.3,13.75,16.85,21.25,33.48
+RF,Kareemganj,Winter,6270.0,0.003,0.086,0.0,0.0,0.0,0.0,4.65
+WS,Kareemganj,Winter,6264.0,1.391,0.617,0.0,0.95,1.15,1.78,5.13
+PM2.5,Kareemganj,Summer,8015.0,35.427,27.657,1.0,17.0,29.0,45.5,376.25
+PM10,Kareemganj,Summer,8184.0,118.325,76.733,1.0,67.25,101.75,151.0,868.0
+NO2,Kareemganj,Summer,8707.0,18.253,21.449,0.15,4.15,6.7,24.35,171.6
+SO2,Kareemganj,Summer,8578.0,13.188,16.555,0.15,6.25,8.69,13.35,198.3
+CO,Kareemganj,Summer,8556.0,0.845,0.835,0.0,0.44,0.6,0.91,8.46
+O3,Kareemganj,Summer,8361.0,37.129,35.706,0.1,13.53,24.05,48.03,476.4
+RH,Kareemganj,Summer,8704.0,55.095,19.639,13.75,39.5,54.5,70.5,98.0
+WD,Kareemganj,Summer,8566.0,157.061,97.162,2.0,52.0,179.875,242.25,359.0
+AT,Kareemganj,Summer,8726.0,30.757,5.994,14.8,26.78,30.69,34.9,47.5
+RF,Kareemganj,Summer,8724.0,0.012,0.22,0.0,0.0,0.0,0.0,10.25
+WS,Kareemganj,Summer,8566.0,2.232,1.045,0.0,1.3,2.18,2.93,6.68
+PM2.5,Kareemganj,Monsoon,5265.0,28.351,57.092,1.0,10.5,19.0,30.5,947.0
+PM10,Kareemganj,Monsoon,5399.0,63.838,63.524,1.0,29.0,49.0,82.5,967.0
+NO2,Kareemganj,Monsoon,6336.0,13.63,8.881,0.9,4.2,14.05,24.35,37.03
+SO2,Kareemganj,Monsoon,6277.0,9.817,4.732,0.15,6.08,9.2,12.93,141.8
+CO,Kareemganj,Monsoon,5993.0,0.848,0.597,0.0,0.58,0.71,0.91,7.55
+O3,Kareemganj,Monsoon,5717.0,28.298,29.311,0.1,12.35,21.35,33.93,430.3
+RH,Kareemganj,Monsoon,6348.0,85.989,9.226,53.33,79.75,88.25,93.5,98.0
+WD,Kareemganj,Monsoon,6231.0,131.524,97.369,6.75,42.0,92.0,228.75,351.75
+AT,Kareemganj,Monsoon,6389.0,29.567,2.613,23.95,27.48,28.98,31.43,37.6
+RF,Kareemganj,Monsoon,6388.0,0.119,0.916,0.0,0.0,0.0,0.0,25.63
+WS,Kareemganj,Monsoon,6231.0,2.34,1.006,0.5,1.55,2.18,2.95,6.65
+PM2.5,Kareemganj,Post-Monsoon,3907.0,72.745,48.393,1.0,39.5,61.5,98.0,346.25
+PM10,Kareemganj,Post-Monsoon,3676.0,177.136,103.712,1.0,104.75,164.75,234.75,746.5
+NO2,Kareemganj,Post-Monsoon,4126.0,13.348,8.367,0.85,4.25,12.94,24.3,25.0
+SO2,Kareemganj,Post-Monsoon,4050.0,10.227,6.609,0.1,7.555,9.7,12.65,189.9
+CO,Kareemganj,Post-Monsoon,4080.0,0.646,0.477,0.0,0.38,0.61,0.79,5.35
+O3,Kareemganj,Post-Monsoon,3913.0,28.854,23.955,0.2,13.0,22.67,35.65,136.7
+RH,Kareemganj,Post-Monsoon,4086.0,80.934,13.465,40.25,72.0,85.0,91.75,98.0
+WD,Kareemganj,Post-Monsoon,4073.0,179.5,98.29,1.0,95.5,212.0,256.33,359.0
+AT,Kareemganj,Post-Monsoon,4129.0,24.549,4.651,12.28,21.43,25.03,27.75,35.63
+RF,Kareemganj,Post-Monsoon,4127.0,0.015,0.205,0.0,0.0,0.0,0.0,6.0
+WS,Kareemganj,Post-Monsoon,4073.0,1.546,0.695,0.0,1.0,1.3,2.0,4.93
+PM2.5,Kareemganj,Train,15216.0,53.483,66.471,1.0,16.25,32.5,62.75,947.0
+PM10,Kareemganj,Train,15410.0,139.356,120.447,1.0,52.0,106.25,190.0,967.0
+NO2,Kareemganj,Train,16908.0,24.218,20.819,0.15,13.3,24.25,24.45,187.13
+SO2,Kareemganj,Train,16274.0,12.335,19.092,0.1,5.87,7.6,9.6,199.7
+CO,Kareemganj,Train,16270.0,0.793,0.693,0.0,0.44,0.6,0.86,7.64
+O3,Kareemganj,Train,15784.0,36.261,35.95,0.1,13.53,23.55,45.708,476.4
+RH,Kareemganj,Train,16928.0,70.611,21.007,14.0,55.5,75.5,88.75,98.0
+WD,Kareemganj,Train,16752.0,161.692,98.325,4.0,54.25,181.0,244.75,359.0
+AT,Kareemganj,Train,16954.0,26.472,7.415,7.3,21.38,27.43,31.38,47.5
+RF,Kareemganj,Train,16950.0,0.035,0.447,0.0,0.0,0.0,0.0,25.63
+WS,Kareemganj,Train,16752.0,1.9,1.001,0.0,1.08,1.65,2.48,6.68
+PM2.5,Kareemganj,Test,7850.0,51.049,35.336,1.0,26.25,42.5,66.0,255.25
+PM10,Kareemganj,Test,7842.0,141.638,81.459,7.0,79.25,126.25,188.75,632.0
+NO2,Kareemganj,Test,8519.0,3.962,2.174,0.1,2.98,3.65,4.25,16.05
+SO2,Kareemganj,Test,8519.0,12.386,2.592,0.3,11.45,12.73,13.4,28.28
+CO,Kareemganj,Test,8408.0,0.937,0.838,0.0,0.61,0.79,0.9,8.46
+O3,Kareemganj,Test,8348.0,24.81,21.82,0.1,10.8,19.45,31.562,152.3
+RH,Kareemganj,Test,8446.0,75.62,18.673,13.75,64.0,80.75,91.0,98.0
+WD,Kareemganj,Test,8382.0,157.014,99.465,1.0,50.25,177.125,243.25,353.5
+AT,Kareemganj,Test,8561.0,25.751,6.83,8.2,21.48,27.03,30.25,44.28
+RF,Kareemganj,Test,8559.0,0.042,0.559,0.0,0.0,0.0,0.0,20.75
+WS,Kareemganj,Test,8382.0,2.014,0.94,0.0,1.18,1.9,2.58,6.68
+PM2.5,SFTI Kusdhira,Overall,25128.0,37.656,24.933,0.0,19.07,32.1,50.53,284.77
+PM10,SFTI Kusdhira,Overall,25224.0,66.144,33.424,0.3,41.38,61.54,85.535,537.87
+NO2,SFTI Kusdhira,Overall,25161.0,19.587,12.254,0.03,14.03,15.98,20.92,303.56
+SO2,SFTI Kusdhira,Overall,25123.0,6.402,6.094,0.0,5.52,6.23,6.86,193.57
+CO,SFTI Kusdhira,Overall,25757.0,0.675,0.441,0.0,0.43,0.58,0.79,10.0
+O3,SFTI Kusdhira,Overall,25197.0,28.426,22.962,0.01,12.15,21.86,38.57,194.54
+RH,SFTI Kusdhira,Overall,24617.0,70.737,27.269,3.81,48.51,76.04,98.98,100.0
+WD,SFTI Kusdhira,Overall,25400.0,184.421,99.285,0.03,93.82,192.475,265.242,359.21
+AT,SFTI Kusdhira,Overall,25402.0,25.063,7.709,5.03,19.62,26.32,30.1,47.25
+RF,SFTI Kusdhira,Overall,25801.0,0.02,0.238,0.0,0.0,0.0,0.0,13.35
+WS,SFTI Kusdhira,Overall,25400.0,0.344,0.36,0.0,0.12,0.21,0.44,9.42
+PM2.5,SFTI Kusdhira,Winter,6204.0,58.31,27.859,0.96,38.23,53.14,74.058,284.77
+PM10,SFTI Kusdhira,Winter,6226.0,91.222,32.316,1.7,68.68,86.515,109.4,537.87
+NO2,SFTI Kusdhira,Winter,6112.0,19.06,7.608,0.13,14.86,16.79,22.03,93.12
+SO2,SFTI Kusdhira,Winter,6160.0,5.755,2.281,0.02,5.25,6.17,6.79,70.7
+CO,SFTI Kusdhira,Winter,6396.0,1.052,0.607,0.0,0.63,0.92,1.42,6.8
+O3,SFTI Kusdhira,Winter,6158.0,28.181,25.892,0.02,9.49,19.485,39.888,179.97
+RH,SFTI Kusdhira,Winter,5994.0,75.775,23.932,13.55,56.025,82.81,99.07,100.0
+WD,SFTI Kusdhira,Winter,6280.0,208.61,105.221,0.03,131.565,225.77,292.752,359.21
+AT,SFTI Kusdhira,Winter,6280.0,16.335,5.568,5.03,12.148,15.405,20.252,33.22
+RF,SFTI Kusdhira,Winter,6409.0,0.001,0.031,0.0,0.0,0.0,0.0,1.75
+WS,SFTI Kusdhira,Winter,6279.0,0.223,0.208,0.0,0.1,0.19,0.29,9.42
+PM2.5,SFTI Kusdhira,Summer,8432.0,37.639,18.8,0.0,23.75,34.6,48.415,158.03
+PM10,SFTI Kusdhira,Summer,8447.0,71.757,28.554,0.5,52.07,67.93,87.98,382.79
+NO2,SFTI Kusdhira,Summer,8401.0,23.854,14.272,0.03,14.47,18.58,29.55,303.56
+SO2,SFTI Kusdhira,Summer,8353.0,6.834,8.192,0.01,5.52,6.36,7.19,193.57
+CO,SFTI Kusdhira,Summer,8568.0,0.595,0.326,0.0,0.43,0.57,0.73,10.0
+O3,SFTI Kusdhira,Summer,8397.0,33.035,25.496,0.01,12.56,27.4,49.11,187.95
+RH,SFTI Kusdhira,Summer,8505.0,47.68,23.912,3.81,28.91,44.71,63.68,99.74
+WD,SFTI Kusdhira,Summer,8503.0,188.254,93.748,1.2,95.635,202.24,268.725,357.46
+AT,SFTI Kusdhira,Summer,8505.0,29.962,6.543,11.48,25.67,29.96,34.58,47.25
+RF,SFTI Kusdhira,Summer,8601.0,0.013,0.226,0.0,0.0,0.0,0.0,13.35
+WS,SFTI Kusdhira,Summer,8505.0,0.474,0.409,0.0,0.18,0.35,0.62,3.37
+PM2.5,SFTI Kusdhira,Monsoon,6223.0,17.87,11.038,0.2,10.495,15.85,22.895,182.57
+PM10,SFTI Kusdhira,Monsoon,6270.0,36.097,17.418,0.3,25.5,33.39,43.678,470.78
+NO2,SFTI Kusdhira,Monsoon,6363.0,16.468,14.842,0.54,12.51,14.25,15.69,270.5
+SO2,SFTI Kusdhira,Monsoon,6329.0,6.357,6.706,0.0,5.44,6.1,6.56,179.38
+CO,SFTI Kusdhira,Monsoon,6448.0,0.443,0.17,0.0,0.37,0.45,0.54,2.75
+O3,SFTI Kusdhira,Monsoon,6337.0,21.136,13.794,0.02,12.3,18.02,25.64,166.36
+RH,SFTI Kusdhira,Monsoon,6196.0,89.078,12.814,45.73,80.33,96.305,99.1,100.0
+WD,SFTI Kusdhira,Monsoon,6309.0,152.653,82.037,4.63,88.39,118.69,215.15,357.43
+AT,SFTI Kusdhira,Monsoon,6309.0,28.716,2.598,22.86,26.71,28.03,30.5,36.91
+RF,SFTI Kusdhira,Monsoon,6443.0,0.058,0.378,0.0,0.0,0.0,0.0,9.5
+WS,SFTI Kusdhira,Monsoon,6308.0,0.403,0.417,0.0,0.11,0.24,0.59,3.33
+PM2.5,SFTI Kusdhira,Post-Monsoon,4269.0,36.517,21.534,0.25,21.04,31.85,48.05,186.45
+PM10,SFTI Kusdhira,Post-Monsoon,4281.0,62.605,26.442,1.91,46.4,59.08,75.6,250.2
+NO2,SFTI Kusdhira,Post-Monsoon,4285.0,16.606,3.656,5.05,14.48,16.17,18.12,50.51
+SO2,SFTI Kusdhira,Post-Monsoon,4281.0,6.558,3.473,0.14,5.87,6.37,6.88,109.7
+CO,SFTI Kusdhira,Post-Monsoon,4345.0,0.624,0.239,0.0,0.49,0.61,0.75,5.61
+O3,SFTI Kusdhira,Post-Monsoon,4305.0,30.521,21.337,0.02,14.81,25.93,40.48,194.54
+RH,SFTI Kusdhira,Post-Monsoon,3922.0,84.061,19.808,25.05,69.9,96.26,99.17,100.0
+WD,SFTI Kusdhira,Post-Monsoon,4308.0,188.117,111.403,1.36,87.972,200.55,277.857,358.54
+AT,SFTI Kusdhira,Post-Monsoon,4308.0,22.764,5.254,9.36,18.98,23.23,26.422,35.06
+RF,SFTI Kusdhira,Post-Monsoon,4348.0,0.008,0.14,0.0,0.0,0.0,0.0,8.15
+WS,SFTI Kusdhira,Post-Monsoon,4308.0,0.178,0.163,0.0,0.1,0.14,0.2,1.51
+PM2.5,SFTI Kusdhira,Train,16698.0,42.95,26.787,0.0,22.47,38.15,57.688,284.77
+PM10,SFTI Kusdhira,Train,16779.0,70.945,35.516,0.3,43.8,66.55,92.71,537.87
+NO2,SFTI Kusdhira,Train,16744.0,21.646,14.479,0.03,13.67,17.65,25.56,303.56
+SO2,SFTI Kusdhira,Train,16668.0,6.348,7.42,0.0,5.1,6.1,6.87,193.57
+CO,SFTI Kusdhira,Train,17183.0,0.687,0.457,0.0,0.45,0.59,0.8,10.0
+O3,SFTI Kusdhira,Train,16763.0,31.937,24.872,0.01,13.56,25.36,45.32,194.54
+RH,SFTI Kusdhira,Train,16855.0,69.81,27.603,5.34,47.095,74.99,98.775,100.0
+WD,SFTI Kusdhira,Train,16897.0,178.87,100.402,0.03,91.67,187.79,262.44,359.21
+AT,SFTI Kusdhira,Train,16899.0,25.34,7.82,5.03,19.735,26.49,30.46,47.25
+RF,SFTI Kusdhira,Train,17208.0,0.017,0.219,0.0,0.0,0.0,0.0,9.5
+WS,SFTI Kusdhira,Train,16898.0,0.361,0.387,0.0,0.12,0.22,0.47,9.42
+PM2.5,SFTI Kusdhira,Test,8430.0,27.169,16.316,0.25,15.03,23.89,35.945,182.57
+PM10,SFTI Kusdhira,Test,8445.0,56.606,26.343,0.3,37.83,54.75,72.45,471.2
+NO2,SFTI Kusdhira,Test,8417.0,15.492,2.573,0.13,14.16,14.88,16.02,93.12
+SO2,SFTI Kusdhira,Test,8455.0,6.508,1.341,0.01,6.03,6.36,6.86,70.7
+CO,SFTI Kusdhira,Test,8574.0,0.653,0.407,0.0,0.41,0.56,0.78,6.8
+O3,SFTI Kusdhira,Test,8434.0,21.45,16.509,0.02,11.102,16.28,27.465,172.7
+RH,SFTI Kusdhira,Test,7762.0,72.748,26.42,3.81,51.975,78.515,99.32,100.0
+WD,SFTI Kusdhira,Test,8503.0,195.451,96.087,1.36,101.58,197.92,268.755,358.94
+AT,SFTI Kusdhira,Test,8503.0,24.511,7.453,5.95,19.285,26.14,29.41,44.46
+RF,SFTI Kusdhira,Test,8593.0,0.026,0.273,0.0,0.0,0.0,0.0,13.35
+WS,SFTI Kusdhira,Test,8502.0,0.31,0.296,0.0,0.13,0.2,0.38,2.59

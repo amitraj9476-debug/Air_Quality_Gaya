@@ -1,0 +1,9 @@
+Variable,Horizon,Best_Model,Protocol,Test_Accuracy_2025,Test_Recall_2025,Test_Precision_2025,Test_F1_2025,Test_PR_AUC_2025,Test_ROC_AUC_2025,Test_FAR_2025
+PM2.5,3h,XGBoost,Train: 2023+2024 | Test: 2025,0.8689,0.819,0.701,0.75,0.847,0.927,0.135
+PM2.5,6h,XGBoost,Train: 2023+2024 | Test: 2025,0.8428,0.809,0.694,0.739,0.838,0.894,0.192
+PM2.5,12h,Random Forest,Train: 2023+2024 | Test: 2025,0.8065,0.814,0.688,0.735,0.826,0.855,0.375
+PM2.5,24h,Random Forest,Train: 2023+2024 | Test: 2025,0.8077,0.803,0.729,0.753,0.834,0.814,0.435
+PM10,3h,XGBoost,Train: 2023+2024 | Test: 2025,0.9162,0.829,0.758,0.788,0.862,0.957,0.098
+PM10,6h,Support Vector Machine,Train: 2023+2024 | Test: 2025,0.9016,0.766,0.811,0.784,0.829,0.922,0.212
+PM10,12h,Support Vector Machine,Train: 2023+2024 | Test: 2025,0.8962,0.814,0.797,0.804,0.84,0.906,0.33
+PM10,24h,Support Vector Machine,Train: 2023+2024 | Test: 2025,0.8817,0.835,0.772,0.802,0.849,0.892,0.453

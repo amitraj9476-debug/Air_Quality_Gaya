@@ -1,0 +1,21 @@
+Station,Variable,Season,Episodes,Extreme_Hours,Pct_Extreme,Threshold
+Collectorate Gaya,PM2.5,Winter,374,4563,70.4,60.0
+Collectorate Gaya,PM2.5,Summer,710,2639,30.0,60.0
+Collectorate Gaya,PM2.5,Monsoon,243,466,7.0,60.0
+Collectorate Gaya,PM2.5,Post-Monsoon,253,2562,58.3,60.0
+Kareemganj,PM2.5,Winter,312,2938,45.3,60.0
+Kareemganj,PM2.5,Summer,285,1105,12.6,60.0
+Kareemganj,PM2.5,Monsoon,135,325,4.9,60.0
+Kareemganj,PM2.5,Post-Monsoon,259,2021,46.0,60.0
+Kareemganj,PM10,Winter,251,5156,79.6,100.0
+Kareemganj,PM10,Summer,525,4215,48.0,100.0
+Kareemganj,PM10,Monsoon,272,906,13.7,100.0
+Kareemganj,PM10,Post-Monsoon,246,2816,64.1,100.0
+SFTI Kusdhira,PM2.5,Winter,277,2470,38.1,60.0
+SFTI Kusdhira,PM2.5,Summer,284,1031,11.7,60.0
+SFTI Kusdhira,PM2.5,Monsoon,18,33,0.5,60.0
+SFTI Kusdhira,PM2.5,Post-Monsoon,95,623,14.2,60.0
+SFTI Kusdhira,PM10,Winter,242,2136,33.0,100.0
+SFTI Kusdhira,PM10,Summer,242,1245,14.2,100.0
+SFTI Kusdhira,PM10,Monsoon,17,39,0.6,100.0
+SFTI Kusdhira,PM10,Post-Monsoon,52,401,9.1,100.0
